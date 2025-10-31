@@ -1,0 +1,3 @@
+MONGO_URI=mongodb+srv://admin:092005@cluster0.2nqs8es.mongodb.net/shadowfoxdb
+PORT=5000
+
